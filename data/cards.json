@@ -1,0 +1,842 @@
+[
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 1,
+    "category": "ANTICIPEREN",
+    "question": "Wij hebben invloed op hoe ondersteuning nu en in de toekomst wordt vormgegeven.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 2,
+    "category": "ANTICIPEREN",
+    "question": "Wij denken vooruit over veranderingen in ondersteuningsbehoeften.",
+    "sub": "Bespreek een situatie."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 3,
+    "category": "ANTICIPEREN",
+    "question": "Wij bereiden ons voor op veranderingen in gedrag of gezondheid.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 4,
+    "category": "ANTICIPEREN",
+    "question": "Bij complexe ondersteuningsvragen maken wij samen een plan.",
+    "sub": "Bespreek ervaringen."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 5,
+    "category": "ANTICIPEREN",
+    "question": "Wij bespreken ontwikkelingen die invloed hebben op het leven van cliënten.",
+    "sub": "Benoem een aantal voorbeelden."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 6,
+    "category": "ANTICIPEREN",
+    "question": "Wij denken vooraf na over de balans tussen veiligheid, vrijheid en eigen regie.",
+    "sub": "Bespreek een situatie."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 7,
+    "category": "ANTICIPEREN",
+    "question": "Wij signaleren vroeg wanneer extra ondersteuning nodig kan zijn.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 8,
+    "category": "ANTICIPEREN",
+    "question": "Wij bespreken met cliënten en verwanten wat belangrijk wordt in de toekomst.",
+    "sub": "Bespreek een situatie."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 9,
+    "category": "ANTICIPEREN",
+    "question": "Wij bereiden ons voor op veranderingen in woon- en leefsituaties.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 10,
+    "category": "ANTICIPEREN",
+    "question": "Wij denken vooruit over situaties die spanning of onrust kunnen veroorzaken.",
+    "sub": "Bespreek ervaringen."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 11,
+    "category": "ANTICIPEREN",
+    "question": "Wij bereiden nieuwe collega's goed voor op complexe begeleidingssituaties.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 12,
+    "category": "ANTICIPEREN",
+    "question": "Wij bespreken welke risico's we in de toekomst verwachten.",
+    "sub": "Benoem een aantal voorbeelden."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 13,
+    "category": "ANTICIPEREN",
+    "question": "Wij hebben ideeën over hoe cliënten meer regie kunnen krijgen.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 14,
+    "category": "LEREN",
+    "question": "Wij bespreken regelmatig waarom iets goed is gegaan.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 15,
+    "category": "LEREN",
+    "question": "Ik voel me vrij om vragen te stellen aan collega's en leidinggevenden.",
+    "sub": "Bespreek situaties waarin je dit wel of niet ervaarde."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 16,
+    "category": "LEREN",
+    "question": "Wij bespreken situaties waarin cliënten ons hebben verrast.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 17,
+    "category": "LEREN",
+    "question": "Wij leren van elkaars begeleidingsstijl.",
+    "sub": "Bespreek een situatie."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 18,
+    "category": "LEREN",
+    "question": "Wij leren van situaties waarin cliënten stappen vooruit zetten.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 19,
+    "category": "LEREN",
+    "question": "Wij maken zichtbaar wat goed werkt voor cliënten.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 20,
+    "category": "LEREN",
+    "question": "Wij delen succesvolle begeleidingsaanpakken.",
+    "sub": "Bespreek een situatie."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 21,
+    "category": "LEREN",
+    "question": "Wij bespreken waarom een bepaalde aanpak succesvol was.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 22,
+    "category": "LEREN",
+    "question": "Wij staan stil bij kleine successen van cliënten.",
+    "sub": "Noem een recent voorbeeld."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 23,
+    "category": "LEREN",
+    "question": "Wij leren van ervaringen van verwanten.",
+    "sub": "Bespreek een situatie."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 24,
+    "category": "LEREN",
+    "question": "Wij bespreken wat cliënten ons leren over goede ondersteuning.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 25,
+    "category": "LEREN",
+    "question": "Wij gebruiken praktijkervaringen om onze begeleiding te verbeteren.",
+    "sub": "Bespreek een situatie."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 26,
+    "category": "LEREN",
+    "question": "Wij zijn nieuwsgierig naar andere manieren van begeleiden.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 27,
+    "category": "MONITOREN",
+    "question": "Ik weet wanneer collega's ondersteuning nodig hebben.",
+    "sub": "Bespreek een situatie waarin je wel of juist niet hielp."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 28,
+    "category": "MONITOREN",
+    "question": "Wanneer een ondersteuningsproces niet goed loopt sturen wij bij.",
+    "sub": "Bespreek een situatie waarin dit succesvol was."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 29,
+    "category": "MONITOREN",
+    "question": "Onze communicatie ondersteunt goede begeleiding.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 30,
+    "category": "MONITOREN",
+    "question": "Ik weet welke expertise collega's hebben.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 31,
+    "category": "MONITOREN",
+    "question": "Wij herkennen veranderingen in gedrag vroegtijdig.",
+    "sub": "Bespreek een situatie."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 32,
+    "category": "MONITOREN",
+    "question": "Verwanten helpen ons belangrijke signalen te herkennen.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 33,
+    "category": "MONITOREN",
+    "question": "Wij herkennen signalen van overvraging.",
+    "sub": "Bespreek een situatie."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 34,
+    "category": "MONITOREN",
+    "question": "Wij houden zicht op spanning binnen groepen.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 35,
+    "category": "MONITOREN",
+    "question": "Wij merken op wanneer een cliënt minder goed in zijn vel zit.",
+    "sub": "Bespreek een situatie."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 36,
+    "category": "MONITOREN",
+    "question": "Wij signaleren wanneer kwaliteit van bestaan onder druk staat.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 37,
+    "category": "MONITOREN",
+    "question": "Wij delen belangrijke observaties tijdig met elkaar.",
+    "sub": "Bespreek een situatie."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 38,
+    "category": "MONITOREN",
+    "question": "Wij nemen signalen van cliënten serieus, ook als deze moeilijk te verwoorden zijn.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 39,
+    "category": "REAGEREN",
+    "question": "Wij kunnen werkzaamheden van elkaar overnemen wanneer dat nodig is.",
+    "sub": "Bespreek een situatie waarin dit wel of niet lukte."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 40,
+    "category": "REAGEREN",
+    "question": "Wij bespreken regelmatig of afspraken en protocollen aansluiten bij de praktijk.",
+    "sub": "Bespreek een situatie."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 41,
+    "category": "REAGEREN",
+    "question": "Wij hebben duidelijkheid over prioriteiten tijdens drukke momenten.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 42,
+    "category": "REAGEREN",
+    "question": "Bij complexe situaties werken wij goed samen met andere disciplines.",
+    "sub": "Bespreek een situatie."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 43,
+    "category": "REAGEREN",
+    "question": "Wij passen onze begeleiding aan wanneer de situatie daarom vraagt.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 44,
+    "category": "REAGEREN",
+    "question": "Ook in onverwachte situaties houden wij de relatie met de cliënt centraal.",
+    "sub": "Bespreek een situatie."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 45,
+    "category": "REAGEREN",
+    "question": "Wij vinden creatieve oplossingen wanneer standaardaanpakken niet werken.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 46,
+    "category": "REAGEREN",
+    "question": "Wij ondersteunen elkaar bij spanningsvolle situaties.",
+    "sub": "Bespreek een situatie."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 47,
+    "category": "REAGEREN",
+    "question": "Wij kunnen omgaan met onverwachte veranderingen in gedrag.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 48,
+    "category": "REAGEREN",
+    "question": "Wij blijven met elkaar in gesprek als situaties ingewikkeld worden.",
+    "sub": "Bespreek een situatie."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 49,
+    "category": "REAGEREN",
+    "question": "Wij weten wie we moeten inschakelen bij complexe vraagstukken.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 50,
+    "category": "REAGEREN",
+    "question": "Wij weten samen passende ondersteuning te bieden wanneer omstandigheden veranderen.",
+    "sub": "Bespreek een situatie."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 51,
+    "category": "RELATIE & EIGEN REGIE",
+    "question": "Wij kennen de cliënt goed genoeg om aan kleine signalen te merken hoe het gaat.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 52,
+    "category": "RELATIE & EIGEN REGIE",
+    "question": "Wij sluiten onze begeleiding aan bij wat voor de cliënt belangrijk is.",
+    "sub": "Bespreek een situatie."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 53,
+    "category": "RELATIE & EIGEN REGIE",
+    "question": "Cliënten hebben invloed op keuzes die hun dagelijks leven raken.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 54,
+    "category": "RELATIE & EIGEN REGIE",
+    "question": "Wij zoeken actief naar manieren waarop cliënten meer eigen regie kunnen ervaren.",
+    "sub": "Bespreek een situatie."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 55,
+    "category": "RELATIE & EIGEN REGIE",
+    "question": "Wij betrekken verwanten op een manier die past bij de wensen van de cliënt.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 56,
+    "category": "RELATIE & EIGEN REGIE",
+    "question": "Wij bespreken regelmatig wat kwaliteit van bestaan betekent voor deze cliënt.",
+    "sub": "Bespreek een situatie."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 57,
+    "category": "RELATIE & EIGEN REGIE",
+    "question": "Wij zoeken naar mogelijkheden in plaats van beperkingen.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 58,
+    "category": "RELATIE & EIGEN REGIE",
+    "question": "Wij durven af te wijken van standaardoplossingen wanneer dit beter aansluit bij de cliënt.",
+    "sub": "Bespreek een situatie."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 59,
+    "category": "RELATIE & EIGEN REGIE",
+    "question": "Wij nemen de tijd om te begrijpen wat achter gedrag schuilgaat.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 60,
+    "category": "RELATIE & EIGEN REGIE",
+    "question": "Wij kijken niet alleen naar risico's, maar ook naar kansen voor ontwikkeling.",
+    "sub": "Bespreek een situatie."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 61,
+    "category": "RELATIE & EIGEN REGIE",
+    "question": "Wij ondersteunen cliënten bij het maken van eigen keuzes, ook als deze keuzes spanning oproepen.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 62,
+    "category": "RELATIE & EIGEN REGIE",
+    "question": "Wij zoeken samen met cliënten naar oplossingen die voor hen betekenisvol zijn.",
+    "sub": "Bespreek een situatie."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 63,
+    "category": "RELATIE & EIGEN REGIE",
+    "question": "Verwanten leveren waardevolle kennis die bijdraagt aan goede ondersteuning.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 64,
+    "category": "RELATIE & EIGEN REGIE",
+    "question": "Wij bespreken regelmatig hoe cliënten hun ondersteuning ervaren.",
+    "sub": "Bespreek een situatie."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 65,
+    "category": "RELATIE & EIGEN REGIE",
+    "question": "Wij herkennen wanneer een cliënt behoefte heeft aan meer of juist minder ondersteuning.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 66,
+    "category": "RELATIE & EIGEN REGIE",
+    "question": "Wij respecteren verschillen in wensen, normen en levensstijl van cliënten.",
+    "sub": "Bespreek een situatie."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 67,
+    "category": "RELATIE & EIGEN REGIE",
+    "question": "Wij creëren ruimte voor cliënten om nieuwe ervaringen op te doen.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 68,
+    "category": "RELATIE & EIGEN REGIE",
+    "question": "Wij zoeken samen naar een goede balans tussen veiligheid en autonomie.",
+    "sub": "Bespreek een situatie."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 69,
+    "category": "RELATIE & EIGEN REGIE",
+    "question": "Wij vieren samen met cliënten behaalde successen.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "GEHANDICAPTENZORG",
+    "num": 70,
+    "category": "RELATIE & EIGEN REGIE",
+    "question": "Wij weten wat een goede dag is voor de cliënt en proberen daaraan bij te dragen.",
+    "sub": "Bespreek een situatie."
+  },
+  {
+    "deck": "VVT",
+    "num": 1,
+    "category": "ANTICIPEREN",
+    "question": "Wij hebben invloed op hoe we de zorg nu en in de toekomst organiseren.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "VVT",
+    "num": 2,
+    "category": "ANTICIPEREN",
+    "question": "Wij denken samen vooruit over veranderingen die invloed kunnen hebben op cliënten.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "VVT",
+    "num": 3,
+    "category": "ANTICIPEREN",
+    "question": "Wij bereiden ons voor op veranderingen in de gezondheid van cliënten.",
+    "sub": "Bespreek een situatie."
+  },
+  {
+    "deck": "VVT",
+    "num": 4,
+    "category": "ANTICIPEREN",
+    "question": "Bij complexe zorgvragen maken wij bewust tijd om samen een plan te maken.",
+    "sub": "Bespreek ervaringen."
+  },
+  {
+    "deck": "VVT",
+    "num": 5,
+    "category": "ANTICIPEREN",
+    "question": "Wij bespreken ontwikkelingen die invloed hebben op ons werk.",
+    "sub": "Benoem enkele voorbeelden."
+  },
+  {
+    "deck": "VVT",
+    "num": 6,
+    "category": "ANTICIPEREN",
+    "question": "Wij denken vooraf na over de balans tussen veiligheid en kwaliteit van leven.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "VVT",
+    "num": 7,
+    "category": "ANTICIPEREN",
+    "question": "Wij signaleren vroeg wanneer extra ondersteuning nodig kan zijn.",
+    "sub": "Bespreek een situatie."
+  },
+  {
+    "deck": "VVT",
+    "num": 8,
+    "category": "ANTICIPEREN",
+    "question": "Wij bespreken met cliënten en familie wat belangrijk wordt in de toekomst.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "VVT",
+    "num": 9,
+    "category": "ANTICIPEREN",
+    "question": "Wij houden rekening met veranderingen in zorgzwaarte.",
+    "sub": "Bespreek een situatie."
+  },
+  {
+    "deck": "VVT",
+    "num": 10,
+    "category": "ANTICIPEREN",
+    "question": "Wij bereiden nieuwe collega's goed voor op complexe situaties.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "VVT",
+    "num": 11,
+    "category": "ANTICIPEREN",
+    "question": "Wij denken vooraf na over mogelijke knelpunten in de planning.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "VVT",
+    "num": 12,
+    "category": "ANTICIPEREN",
+    "question": "Wij bespreken regelmatig welke risico's we in de toekomst verwachten.",
+    "sub": "Bespreek een situatie."
+  },
+  {
+    "deck": "VVT",
+    "num": 13,
+    "category": "ANTICIPEREN",
+    "question": "Wij hebben ideeën over hoe persoonsgerichte zorg zich verder kan ontwikkelen.",
+    "sub": "Benoem enkele voorbeelden."
+  },
+  {
+    "deck": "VVT",
+    "num": 14,
+    "category": "LEREN",
+    "question": "Wij bespreken regelmatig waarom iets goed is gegaan.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "VVT",
+    "num": 15,
+    "category": "LEREN",
+    "question": "Ik voel me vrij om vragen te stellen aan collega's en leidinggevenden.",
+    "sub": "Bespreek ervaringen."
+  },
+  {
+    "deck": "VVT",
+    "num": 16,
+    "category": "LEREN",
+    "question": "Wij bespreken situaties waarin wij verrast werden.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "VVT",
+    "num": 17,
+    "category": "LEREN",
+    "question": "Wij leren van elkaars aanpak.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "VVT",
+    "num": 18,
+    "category": "LEREN",
+    "question": "Wij leren van situaties waarin cliënten tevreden waren.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "VVT",
+    "num": 19,
+    "category": "LEREN",
+    "question": "Wij maken zichtbaar wat goed werkt in de dagelijkse praktijk.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "VVT",
+    "num": 20,
+    "category": "LEREN",
+    "question": "Wij delen ervaringen tussen teams en locaties.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "VVT",
+    "num": 21,
+    "category": "LEREN",
+    "question": "Wij bespreken waarom een bepaalde aanpak succesvol was.",
+    "sub": "Bespreek een situatie."
+  },
+  {
+    "deck": "VVT",
+    "num": 22,
+    "category": "LEREN",
+    "question": "Wij staan stil bij kleine successen.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "VVT",
+    "num": 23,
+    "category": "LEREN",
+    "question": "Wij leren van situaties waarin een cliënt onverwacht vooruitging.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "VVT",
+    "num": 24,
+    "category": "LEREN",
+    "question": "Wij bespreken regelmatig wat familie ons leert.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "VVT",
+    "num": 25,
+    "category": "LEREN",
+    "question": "Wij gebruiken ervaringen van collega's om ons werk te verbeteren.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "VVT",
+    "num": 26,
+    "category": "LEREN",
+    "question": "Wij zijn nieuwsgierig naar hoe anderen hun werk uitvoeren.",
+    "sub": "Bespreek een situatie."
+  },
+  {
+    "deck": "VVT",
+    "num": 27,
+    "category": "MONITOREN",
+    "question": "Ik weet wanneer collega's hulp nodig hebben.",
+    "sub": "Bespreek een situatie."
+  },
+  {
+    "deck": "VVT",
+    "num": 28,
+    "category": "MONITOREN",
+    "question": "Wanneer een proces niet goed loopt sturen wij tijdig bij.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "VVT",
+    "num": 29,
+    "category": "MONITOREN",
+    "question": "Onze communicatie ondersteunt goede zorgverlening.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "VVT",
+    "num": 30,
+    "category": "MONITOREN",
+    "question": "Ik weet welke expertise collega's hebben.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "VVT",
+    "num": 31,
+    "category": "MONITOREN",
+    "question": "Wij herkennen veranderingen bij cliënten vroegtijdig.",
+    "sub": "Bespreek een situatie."
+  },
+  {
+    "deck": "VVT",
+    "num": 32,
+    "category": "MONITOREN",
+    "question": "Familie helpt ons belangrijke signalen te herkennen.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "VVT",
+    "num": 33,
+    "category": "MONITOREN",
+    "question": "Wij weten welke cliënten extra aandacht nodig hebben.",
+    "sub": "Bespreek een situatie."
+  },
+  {
+    "deck": "VVT",
+    "num": 34,
+    "category": "MONITOREN",
+    "question": "Wij houden zicht op de werkdruk binnen het team.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "VVT",
+    "num": 35,
+    "category": "MONITOREN",
+    "question": "Wij merken op wanneer een cliënt zich anders gedraagt dan gebruikelijk.",
+    "sub": "Bespreek een situatie."
+  },
+  {
+    "deck": "VVT",
+    "num": 36,
+    "category": "MONITOREN",
+    "question": "Wij signaleren wanneer kwaliteit van leven onder druk komt te staan.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "VVT",
+    "num": 37,
+    "category": "MONITOREN",
+    "question": "Wij delen belangrijke observaties tijdig met elkaar.",
+    "sub": "Bespreek een situatie."
+  },
+  {
+    "deck": "VVT",
+    "num": 38,
+    "category": "MONITOREN",
+    "question": "Wij houden rekening met signalen van vrijwilligers en mantelzorgers.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "VVT",
+    "num": 39,
+    "category": "REAGEREN",
+    "question": "Wij kunnen werkzaamheden van elkaar overnemen wanneer dat nodig is.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "VVT",
+    "num": 40,
+    "category": "REAGEREN",
+    "question": "Wij bespreken regelmatig of protocollen werkbaar zijn in de praktijk.",
+    "sub": "Bespreek een situatie."
+  },
+  {
+    "deck": "VVT",
+    "num": 41,
+    "category": "REAGEREN",
+    "question": "Wij hebben duidelijkheid over prioriteiten tijdens drukte.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "VVT",
+    "num": 42,
+    "category": "REAGEREN",
+    "question": "Bij complexe situaties werken wij goed samen met andere disciplines.",
+    "sub": "Bespreek een situatie."
+  },
+  {
+    "deck": "VVT",
+    "num": 43,
+    "category": "REAGEREN",
+    "question": "Wij passen onze aanpak aan wanneer een cliënt dat nodig heeft.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "VVT",
+    "num": 44,
+    "category": "REAGEREN",
+    "question": "Ook onder tijdsdruk lukt het ons persoonsgerichte zorg te bieden.",
+    "sub": "Bespreek een situatie."
+  },
+  {
+    "deck": "VVT",
+    "num": 45,
+    "category": "REAGEREN",
+    "question": "Wij vinden creatieve oplossingen wanneer standaardaanpakken niet werken.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "VVT",
+    "num": 46,
+    "category": "REAGEREN",
+    "question": "Wij ondersteunen elkaar bij onverwachte situaties.",
+    "sub": "Bespreek een situatie."
+  },
+  {
+    "deck": "VVT",
+    "num": 47,
+    "category": "REAGEREN",
+    "question": "Wij kunnen omgaan met plotselinge veranderingen in de planning.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "VVT",
+    "num": 48,
+    "category": "REAGEREN",
+    "question": "Wij blijven met elkaar in gesprek als situaties ingewikkeld worden.",
+    "sub": "Bespreek een situatie."
+  },
+  {
+    "deck": "VVT",
+    "num": 49,
+    "category": "REAGEREN",
+    "question": "Wij weten wie we moeten inschakelen bij complexe vraagstukken.",
+    "sub": "Bespreek een voorbeeld."
+  },
+  {
+    "deck": "VVT",
+    "num": 50,
+    "category": "REAGEREN",
+    "question": "Wij weten samen goede zorg te leveren wanneer omstandigheden veranderen.",
+    "sub": "Bespreek een situatie."
+  }
+]
